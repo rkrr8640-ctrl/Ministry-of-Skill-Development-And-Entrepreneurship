@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NCVT MIS - Trainee MarkSheet Year 2</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Verdana', sans-serif; margin: 0; padding: 0; background-color: #f4f7f9; font-size: 11px; }
+        
+        /* Top Header */
+        .header-top { background: #fff; padding: 5px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0056b3; }
+        .gov-brand { display: flex; align-items: center; gap: 10px; }
+        .gov-brand img { height: 45px; }
+        .gov-brand h1 { color: #003366; font-size: 18px; margin: 0; font-weight: bold; }
+        
+        .top-right-nav { text-align: right; }
+        .links-top { color: #0056b3; font-size: 10px; margin-bottom: 4px; }
+        .icon-menu { display: flex; gap: 12px; justify-content: flex-end; font-weight: bold; color: #0056b3; }
+        .icon-menu span { display: flex; align-items: center; gap: 4px; cursor: pointer; }
+        .icon-menu i { color: #f39c12; font-size: 14px; }
+
+        /* Main Blue Navigation */
+        .nav-bar { background-color: #5da9e9; display: flex; border-bottom: 1px solid #fff; overflow-x: auto; }
+        .nav-bar a { text-decoration: none; color: #000; padding: 7px 15px; font-weight: bold; border-right: 1px solid #4a89c5; white-space: nowrap; font-size: 10px; }
+
+        /* Container */
+        .wrapper { width: 98%; margin: 8px auto; background: #fff; border: 1px solid #b4c7e7; box-shadow: 2px 2px 5px rgba(0,0,0,0.1); }
+        .title-strip { font-size: 15px; font-weight: bold; padding: 8px; border-bottom: 1px solid #ddd; }
+
+        /* Search & Result Boxes */
+        .box-container { border: 2px solid #5da9e9; margin: 10px; border-radius: 2px; }
+        .box-header { background: #5da9e9; color: #000; padding: 5px 10px; font-weight: bold; border-bottom: 1px solid #4a89c5; }
+        .box-body { padding: 12px; }
+
+        /* Search Table */
+        .form-table { width: 100%; border: none; }
+        .label-req { color: red; font-weight: bold; text-align: right; padding-right: 10px; width: 22%; }
+        input, select { border: 1px solid #7a9cbf; padding: 2px; width: 180px; font-size: 11px; }
+        .btn-row { text-align: center; margin-top: 12px; }
+        .btn-action { background: #5da9e9; border: 1px solid #444; padding: 2px 20px; font-weight: bold; cursor: pointer; margin: 0 5px; }
+
+        /* MarkSheet Data Table */
+        .data-table { width: 100%; border-collapse: collapse; margin-bottom: 15px; }
+        .data-table td { border: 1px solid #d0d7e5; padding: 6px; }
+        .d-label { font-weight: bold; background: #fff; width: 14%; }
+        .d-value { width: 36%; color: #003366; }
+
+        /* Marks Grid (Year 2 Specific) */
+        .marks-grid { width: 100%; border-collapse: collapse; border: 1px solid #999; }
+        .marks-grid th { background: #5da9e9; border: 1px solid #fff; padding: 6px; font-size: 10px; }
+        .marks-grid td { border: 1px solid #999; padding: 5px; text-align: center; }
+        .marks-grid .subject { text-align: left; padding-left: 10px; font-weight: normal; }
+        .total-row { font-weight: bold; background: #e8f1ff; }
+
+        /* Bottom Status Box */
+        .status-box { position: fixed; bottom: 60px; right: 20px; background: #92d050; border: 1px solid #000; padding: 8px; font-size: 10px; border-radius: 3px; z-index: 100; }
+
+        /* Footer */
+        .footer { background: #5da9e9; padding: 10px 20px; font-weight: bold; border-top: 2px solid #003366; position: fixed; bottom: 0; width: 100%; box-sizing: border-box; }
+    </style>
+</head>
+<body>
+
+    <div class="header-top">
+        <div class="gov-brand">
+            <img src="Ashoka Pillar.png" alt="Emblem">
+            <h1>Ministry of Skill Development And Entrepreneurship</h1>
+        </div>
+        <div class="top-right-nav">
+            <div class="links-top">+A | A | -A &nbsp;&nbsp; Terms & Conditions | Privacy Policy</div>
+            <div class="icon-menu">
+                <span><i class="fa fa-envelope"></i> Support</span>
+                <span><i class="fa fa-sign-in"></i> Login</span>
+                <span><i class="fa fa-question-circle"></i> FAQ</span>
+                <span><i class="fa fa-info-circle"></i> Help</span>
+                <span><i class="fa fa-sitemap"></i> SiteMap</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="nav-bar">
+        <a href="#">Home</a><a href="#">ITI</a><a href="#">Trainee</a><a href="#">Verification</a>
+        <a href="#">Instructor</a><a href="#">Examiner</a><a href="#">Calendar</a><a href="#">CFI</a>
+        <a href="#">Help</a><a href="#">Dashboard</a><a href="#">Complaint Tool</a>
+    </div>
+
+    <div class="wrapper">
+        <div class="title-strip">Trainee MarkSheet</div>
+
+        <div class="box-container">
+            <div class="box-header">Search Criteria</div>
+            <div class="box-body">
+                <table class="form-table">
+                    <tr>
+                        <td class="label-req">Roll Number/Registration Number*</td>
+                        <td><input type="text" value="R200809228068"></td>
+                        <td class="label-req">Exam System*</td>
+                        <td><select><option>Annual</option></select></td>
+                    </tr>
+                    <tr>
+                        <td class="label-req">Year*</td>
+                        <td><select><option>2</option></select></td>
+                    </tr>
+                </table>
+                <div class="btn-row">
+                    <button class="btn-action">Search</button>
+                    <button class="btn-action">Clear</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="box-container">
+            <div class="box-header">Search Results</div>
+            <div class="box-body">
+                <table class="data-table">
+                    <tr>
+                        <td class="d-label">Roll Number:</td><td class="d-value">200809228068</td>
+                        <td class="d-label">Trainee Name:</td><td class="d-value">RAJ KUMAR</td>
+                        <td class="d-label">Academic Session:</td><td class="d-value">Aug 2020 (Annual 2)</td>
+                    </tr>
+                    <tr>
+                        <td class="d-label">Trade Name:</td><td class="d-value">Electrician (NSQF)</td>
+                        <td class="d-label">Exam Session:</td><td class="d-value">Aug 2022</td>
+                    </tr>
+                    <tr>
+                        <td class="d-label">ITI Code:</td><td class="d-value" style="color:blue; text-decoration:underline;">PR09001191</td>
+                        <td class="d-label">ITI Name:</td><td class="d-value">Shubhawati Devi ITC</td>
+                    </tr>
+                    <tr>
+                        <td class="d-label">Overall Result:</td><td class="d-value" style="font-weight:bold;">Pass</td>
+                    </tr>
+                </table>
+
+                <table class="marks-grid">
+                    <thead>
+                        <tr>
+                            <th width="50%">Summative Assessment</th>
+                            <th width="15%">Max. Marks</th>
+                            <th width="15%">Min. Pass Marks</th>
+                            <th width="20%">Marks Secured</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td class="subject">Trade Theory</td><td>100</td><td>33</td><td>33</td></tr>
+                        <tr><td class="subject">Employability Skills</td><td>50</td><td>17</td><td>32</td></tr>
+                        <tr><td class="subject">Trade Practical</td><td>250</td><td>150</td><td>232</td></tr>
+                        <tr><td class="subject">Formative Assessment</td><td>200</td><td>120</td><td>194</td></tr>
+                        <tr class="total-row"><td class="subject">Total</td><td>600</td><td></td><td>491</td></tr>
+                    </tbody>
+                </table>
+                <p style="font-size: 10px; margin-top: 10px;"><b>Result Date:</b> 9/7/2022</p>
+                <div style="text-align:center; margin-top: 15px;">
+                    <button class="btn-action" style="background:#5da9e9; border:1px solid #444; padding:3px 25px;">Redirect To Answer Sheet</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="status-box">
+        • Result Fetched for:<br>
+        1. <b>Roll No. / Registration No.:</b> R200809228068<br>
+        2. <b>Exam System:</b> Annual<br>
+        3. <b>Year:</b> 2
+    </div>
+
+    <div class="footer">
+        <div style="float:left;">© 2015 Ministry of Skill Development And Entrepreneurship, Government of India.</div>
+        <div style="float:right; font-size: 9px; font-weight: normal;">
+            Total Hits : 3,476,921 | Yearly Hits : 1,665,839 | Monthly Hits : 58,996
+        </div>
+    </div>
+
+</body>
+</html>
